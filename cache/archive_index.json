@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09",
+    "file": "reports/20261209.html",
+    "strong": 28,
+    "moderate": 239
+  },
+  {
     "date": "2026-12-08",
     "file": "reports/20261208.html",
     "strong": 16,
@@ -532,11 +538,5 @@
     "file": "reports/20260805.html",
     "strong": 49,
     "moderate": 332
-  },
-  {
-    "date": "2026-08-04",
-    "file": "reports/20260804.html",
-    "strong": 36,
-    "moderate": 318
   }
 ]
